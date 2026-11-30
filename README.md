@@ -11,13 +11,13 @@
 
 Sou formada em Arquitetura e Urbanismo e trabalhei como arquiteta por sete anos. Nesse período, conversei com clientes para entender suas necessidades, coordenei equipes, cumpri prazos e transformei ideias em documentação técnica precisa e de acordo com as normas.
 
-Hoje estou em transição para a área de tecnologia e curso **Tecnologo em Análise e Desenvolvimento de Sistemas no Senac RN**. Levo comigo o que aprendi na arquitetura como base para construir software.
+Hoje estou em transição para a área de tecnologia e curso **Tecnologia em Análise e Desenvolvimento de Sistemas no Senac RN**. Levo comigo o que aprendi na arquitetura como base para construir software.
 
 Levantar requisitos, revisar detalhes antes da entrega e seguir normas técnicas são tarefas que eu já fazia todos os dias e que fazem toda a diferença no desenvolvimento de software. Acredito que essa bagagem é um diferencial.
 
 ## 🙋‍♀️ Sobre mim
 
-- 🎓 Cursando Tecnologo em Análise e Desenvolvimento de Sistemas (Senac RN)
+- 🎓 Cursando Tecnologia em Análise e Desenvolvimento de Sistemas (Senac RN)
 - 🔎 Buscando **estágio** em back-end, front-end, dados ou IA
 - 🤝 Quero contribuir com visão de projeto e aprender com uma equipe técnica
 - 📍 Natal, RN, Brasil
