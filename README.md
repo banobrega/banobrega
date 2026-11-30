@@ -17,7 +17,7 @@ Levantar requisitos, revisar detalhes antes da entrega e seguir normas técnicas
 
 ## 🙋‍♀️ Sobre mim
 
-- 🎓 Cursando Tecnologia em Análise e Desenvolvimento de Sistemas (Senac RN)
+- 🎓 Cursando Tecnologo em Análise e Desenvolvimento de Sistemas (Senac RN)
 - 🔎 Buscando **estágio** em back-end, front-end, dados ou IA
 - 🤝 Quero contribuir com visão de projeto e aprender com uma equipe técnica
 - 📍 Natal, RN, Brasil
