@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou a Bárbara Nóbrega 👋</h1>
 
 <p align="center">
-  <b>Arquiteta e urbanista em transição para desenvolvimento de software</b><br>
+  <b>Arquiteta e urbanista em transição para o desenvolvimento de software</b><br>
   Estudante de Análise e Desenvolvimento de Sistemas · Natal, RN
 </p>
 
@@ -9,15 +9,15 @@
 
 ## 🏛️ ➜ 💻 Minha história
 
-Sou formada em Arquitetura e Urbanismo e passei 7 anos projetando espaços: conversando com clientes para entender o que eles precisavam, coordenando equipes, cumprindo prazos e transformando ideias em documentação técnica precisa e de acordo com as normas.
+Sou formada em Arquitetura e Urbanismo e trabalhei como arquiteta por sete anos. Nesse período, conversei com clientes para entender suas necessidades, coordenei equipes, cumpri prazos e transformei ideias em documentação técnica precisa e de acordo com as normas.
 
-Com o tempo, percebi que a parte de que eu mais gostava era resolver problemas com lógica e organização. Foi assim que comecei a programar. Hoje curso **Análise e Desenvolvimento de Sistemas no Senac RN** e uso o que aprendi na arquitetura como base para construir software.
+Hoje estou em transição para a área de tecnologia e curso **Tecnologia em Análise e Desenvolvimento de Sistemas no Senac RN**. Levo comigo o que aprendi na arquitetura como base para construir software.
 
-Levantar requisitos, revisar detalhes antes da entrega e seguir normas técnicas são coisas que eu já fazia todos os dias, e que fazem toda a diferença no desenvolvimento. Acredito que essa bagagem me ajuda especialmente em projetos ligados a **construção civil, urbanismo e acessibilidade**.
+Levantar requisitos, revisar detalhes antes da entrega e seguir normas técnicas são tarefas que eu já fazia todos os dias e que fazem toda a diferença no desenvolvimento de software. Acredito que essa bagagem é um diferencial.
 
 ## 🙋‍♀️ Sobre mim
 
-- 🎓 Cursando Tecnólogo em Análise e Desenvolvimento de Sistemas (Senac RN)
+- 🎓 Cursando Tecnologia em Análise e Desenvolvimento de Sistemas (Senac RN)
 - 🔎 Buscando **estágio** em back-end, front-end, dados ou IA
 - 🤝 Quero contribuir com visão de projeto e aprender com uma equipe técnica
 - 📍 Natal, RN, Brasil
@@ -54,27 +54,27 @@ Levantar requisitos, revisar detalhes antes da entrega e seguir normas técnicas
 
 ## 🚀 Projetos
 
-Meus primeiros projetos nasceram de problemas reais que eu enfrentava no dia a dia da arquitetura. Os dois estão reunidos no repositório [**arq_calc**](https://github.com/banobrega/arq_calc).
+Meus primeiros projetos resolvem problemas reais do dia a dia da arquitetura. Os dois estão reunidos no repositório [**arq_calc**](https://github.com/banobrega/arq_calc).
 
 ### 📐 Calculadora de Índices Urbanísticos
 
-Calcular índices urbanísticos à mão é repetitivo e sujeito a erros. Esta calculadora automatiza o cálculo da **taxa de ocupação**, do **coeficiente de aproveitamento** e da **taxa de permeabilidade**, reduzindo erros de cálculo manual.
+Calcular índices urbanísticos manualmente é um trabalho repetitivo e sujeito a erros. Esta calculadora automatiza o cálculo da **taxa de ocupação**, do **coeficiente de aproveitamento** e da **taxa de permeabilidade**, reduzindo os erros do cálculo manual.
 
-**Tecnologias:** HTML, CSS, JavaScript, SVG e Python · Desenvolvida com apoio do Claude Code
+**Tecnologias:** HTML, CSS, JavaScript, SVG e Python · Desenvolvida com o apoio do Claude Code
 🔗 [Ver repositório](https://github.com/banobrega/arq_calc)
 
 ### ♿ Calculadora de Rampa
 
-Dimensionar rampas acessíveis exige seguir as regras da **NBR 9050**. Esta calculadora encontra a inclinação, o comprimento ou a altura da rampa conforme a norma, agilizando o dimensionamento.
+O dimensionamento de rampas acessíveis exige o cumprimento das regras da **NBR 9050**. Esta calculadora determina a inclinação, o comprimento ou a altura da rampa conforme a norma, agilizando o dimensionamento.
 
-**Tecnologias:** HTML, CSS, JavaScript, SVG e Python · Desenvolvida com apoio do Claude Code
+**Tecnologias:** HTML, CSS, JavaScript, SVG e Python · Desenvolvida com o apoio do Claude Code
 🔗 [Ver repositório](https://github.com/banobrega/arq_calc)
 
 ## 🎓 Formação
 
 | Curso | Instituição | Período |
 |---|---|---|
-| Tecnólogo em Análise e Desenvolvimento de Sistemas | Senac RN | ago/2026 – dez/2028 |
+| Tecnologia em Análise e Desenvolvimento de Sistemas | Senac RN | ago/2026 – dez/2028 |
 | Bacharelado em Arquitetura e Urbanismo | UNP – Universidade Potiguar | 2015 – 2019 |
 
 ## 📚 Cursos
@@ -88,7 +88,7 @@ Dimensionar rampas acessíveis exige seguir as regras da **NBR 9050**. Esta calc
 ## 💼 Experiência anterior
 
 **Arquiteta · Lui Medeiros Arquitetura (2021 – 2026)**
-Projetos arquitetônicos e de interiores, do levantamento de requisitos com o cliente até a entrega final. Coordenação de equipes, detalhamento técnico executivo e documentação para obra, com foco em precisão, conformidade com normas e revisão de erros antes da execução.
+Atuei em projetos arquitetônicos e de interiores, do levantamento de requisitos com o cliente até a entrega final. Coordenei equipes e elaborei o detalhamento técnico executivo e a documentação para obra, com foco em precisão, conformidade com as normas e revisão de erros antes da execução.
 
 ## 📫 Contato
 
