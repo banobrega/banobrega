@@ -9,7 +9,7 @@
 
 ## 🏛️ ➜ 💻 Minha história
 
-Sou formada em Arquitetura e Urbanismo e passei cinco anos projetando espaços: conversando com clientes para entender o que eles precisavam, coordenando equipes, cumprindo prazos e transformando ideias em documentação técnica precisa e de acordo com as normas.
+Sou formada em Arquitetura e Urbanismo e passei 7 anos projetando espaços: conversando com clientes para entender o que eles precisavam, coordenando equipes, cumprindo prazos e transformando ideias em documentação técnica precisa e de acordo com as normas.
 
 Com o tempo, percebi que a parte de que eu mais gostava era resolver problemas com lógica e organização. Foi assim que comecei a programar. Hoje curso **Análise e Desenvolvimento de Sistemas no Senac RN** e uso o que aprendi na arquitetura como base para construir software.
 
